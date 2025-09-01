@@ -1,0 +1,64 @@
+#addform {
+  width: 400px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  
+}
+
+
+#addform h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #333;
+}
+
+#addform h2 i {
+  color: #4CAF50;
+  margin-left: 8px;
+}
+
+
+ input
+ {
+  width: 90%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+ }
+
+#addform input:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.4);
+}
+
+
+#sbtbtn {
+  width: 95%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #4CAF50;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#sbtbtn:hover 
+{
+  background: #45a049;
+  
+}

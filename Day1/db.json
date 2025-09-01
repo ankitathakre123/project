@@ -1,0 +1,52 @@
+{
+  "Employee": [
+    {
+      "id": "1",
+      "name": "Ankita Thakre",
+      "email": "athakre4154@gmail.com",
+      "image": "https://i.pinimg.com/280x280_RS/79/dd/11/79dd11a9452a92a1accceec38a45e16a.jpg",
+      "designation": ".Net Developer",
+      "department": "Software Development / Engineering"
+    },
+    {
+      "id": "2",
+      "name": "Pradnya Jadhav",
+      "email": "pradnya@gmail.com",
+      "image": "https://i.pinimg.com/280x280_RS/79/dd/11/79dd11a9452a92a1accceec38a45e16a.jpg",
+      "designation": "QA Engineer",
+      "department": "Quality Assurance (QA) / Testing"
+    },
+    {
+      "id": "2",
+      "name": "Rani Samrit",
+      "email": "Rani123@gmail.com",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYodX4PS5R7aKD07Tli-JcxLDvuKv5PZOFZHpuihWbTu63e-riirBBrvu8IqOJz7XjaSQ&usqp=CAU",
+      "designation": "Developer",
+      "department": "Software Development / Engineering"
+    },
+    {
+      "id": "4",
+      "name": "Kartik Gadekar",
+      "email": "Kartik123@gmail.com",
+      "image": "https://dmims.edu.in/wp-content/uploads/2023/09/801997_user_512x512.png",
+      "designation": "QA Engineer",
+      "department": "Quality Assurance (QA) / Testing"
+    },
+    {
+      "id": "5",
+      "name": "Himanshu Chimote",
+      "email": "Himanshu@gmail.com",
+      "image": "https://i.pinimg.com/280x280_RS/79/dd/11/79dd11a9452a92a1accceec38a45e16a.jpg",
+      "designation": "Developer",
+      "department": "Software Development / Engineering"
+    },
+    {
+      "id": "6",
+      "name": "Gajendra Tandekar",
+      "email": "Gajendra123@gmail.com",
+      "image": "https://i.pinimg.com/280x280_RS/79/dd/11/79dd11a9452a92a1accceec38a45e16a.jpg",
+      "designation": "QA Engineer",
+      "department": "Quality Assurance (QA) / Testing"
+    }
+  ]
+}
